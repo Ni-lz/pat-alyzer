@@ -2,78 +2,78 @@
   {
     "field":"ball_machine",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"ball_set",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"draw_order_1",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"draw_order_2",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"draw_order_3",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"draw_order_4",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"draw_order_5",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"star_order_1",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"star_order_2",
     "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "total_draws":2004,
+    "coverage_rate":0.1507,
     "status":"PARTIAL"
   },
   {
     "field":"metadata_status",
-    "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "filled_rows":303,
+    "total_draws":2004,
+    "coverage_rate":0.1512,
     "status":"PARTIAL"
   },
   {
     "field":"metadata_rows_overall",
-    "filled_rows":302,
-    "total_draws":2003,
-    "coverage_rate":0.1508,
+    "filled_rows":303,
+    "total_draws":2004,
+    "coverage_rate":0.1512,
     "status":"OK"
   }
 ]

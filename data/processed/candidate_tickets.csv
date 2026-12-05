@@ -1,11 +1,11 @@
 numbers,stars,zone_signature,hybrid_score,odd_even_score,low_high_score,sum_score,pair_score,triplet_score,gap_overdue_score,star_pattern_score,anti_crowd_score,duplicate_penalty,final_strategy_score,why_selected
-"6, 11, 22, 40, 45","5, 8",1-1-1-1-1,74,100,100,100,82,40,100,100,65,0,85,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 124 | Avg gap 21.4 | Star zone 0-2-0 | No exact historical duplicate
-"1, 19, 22, 40, 42","1, 12",1-1-1-1-1,74,100,100,100,84,40,100,95,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 124 | Avg gap 19.2 | Star zone 1-0-1 | No exact historical duplicate
-"4, 19, 22, 35, 42","6, 11",1-1-1-1-1,74,100,100,100,79,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 122 | Avg gap 13.0 | Star zone 0-1-1 | No exact historical duplicate
-"1, 19, 28, 40, 50","5, 8",1-1-1-1-1,74,100,100,100,79,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 138 | Avg gap 23.0 | Star zone 0-2-0 | No exact historical duplicate
-"1, 19, 28, 40, 42","11, 12",1-1-1-1-1,74,100,100,100,75,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 130 | Avg gap 21.0 | Star zone 0-0-2 | No exact historical duplicate
-"4, 19, 21, 40, 42","2, 10",1-1-1-1-1,74,100,100,100,75,40,100,95,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 126 | Avg gap 16.2 | Star zone 1-0-1 | No exact historical duplicate
-"4, 11, 28, 37, 50","1, 3",1-1-1-1-1,74,100,100,100,73,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 130 | Avg gap 15.2 | Star zone 2-0-0 | No exact historical duplicate
-"4, 20, 29, 40, 45","6, 9",1-1-1-1-1,74,100,100,100,73,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 138 | Avg gap 18.8 | Star zone 0-1-1 | No exact historical duplicate
-"4, 11, 28, 37, 50","9, 12",1-1-1-1-1,74,100,100,100,73,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 130 | Avg gap 15.2 | Star zone 0-0-2 | No exact historical duplicate
-"2, 17, 28, 37, 50","7, 11",1-1-1-1-1,74,100,100,100,72,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 134 | Avg gap 13.2 | Star zone 0-1-1 | No exact historical duplicate
+"9, 11, 22, 40, 42","3, 4",1-1-1-1-1,74,100,100,100,84,40,100,100,65,0,85,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 124 | Avg gap 16.8 | Star zone 2-0-0 | No exact historical duplicate
+"6, 19, 28, 35, 50","2, 11",1-1-1-1-1,74,100,100,100,78,40,100,95,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 138 | Avg gap 23.2 | Star zone 1-0-1 | No exact historical duplicate
+"1, 20, 28, 37, 44","10, 12",1-1-1-1-1,74,100,100,100,76,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 2/3 | Sum 130 | Avg gap 12.8 | Star zone 0-0-2 | No exact historical duplicate
+"4, 11, 25, 40, 50","2, 11",1-1-1-1-1,74,100,100,100,75,40,100,95,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 130 | Avg gap 21.6 | Star zone 1-0-1 | No exact historical duplicate
+"10, 11, 25, 40, 42","8, 10",1-1-1-1-1,74,100,100,100,75,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 128 | Avg gap 16.0 | Star zone 0-1-1 | No exact historical duplicate
+"2, 19, 22, 35, 42","8, 10",1-1-1-1-1,74,100,100,100,73,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 120 | Avg gap 15.6 | Star zone 0-1-1 | No exact historical duplicate
+"2, 19, 22, 35, 42","2, 3",1-1-1-1-1,74,100,100,100,73,40,100,100,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 120 | Avg gap 15.6 | Star zone 2-0-0 | No exact historical duplicate
+"10, 11, 21, 40, 42","7, 9",1-1-1-1-1,74,100,100,100,72,40,100,99,65,0,84,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 2/3 | Low/high 3/2 | Sum 124 | Avg gap 12.4 | Star zone 0-1-1 | No exact historical duplicate
+"1, 11, 22, 35, 42","3, 11",1-1-1-1-1,74,100,100,100,72,40,100,95,65,0,83,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 3/2 | Low/high 3/2 | Sum 111 | Avg gap 13.8 | Star zone 1-0-1 | No exact historical duplicate
+"6, 11, 21, 37, 50","4, 10",1-1-1-1-1,74,100,100,100,72,40,100,95,65,0,83,Hybrid 60/40 zone 1-1-1-1-1 | Odd/even 3/2 | Low/high 3/2 | Sum 125 | Avg gap 17.8 | Star zone 1-0-1 | No exact historical duplicate
