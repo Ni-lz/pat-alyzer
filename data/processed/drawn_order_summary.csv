@@ -1,6 +1,6 @@
 draw_position,rows,avg_number,most_common_number,low_1_25_rate,high_26_50_rate
-draw_order_1,302,25.69,10,0.4934,0.5066
-draw_order_2,302,26.04,24,0.5033,0.4967
-draw_order_3,302,27.3,37,0.4503,0.5497
-draw_order_4,302,25.38,44,0.5099,0.4901
-draw_order_5,302,25.12,8,0.5232,0.4768
+draw_order_1,304,25.6,10,0.4967,0.5033
+draw_order_2,304,25.93,24,0.5066,0.4934
+draw_order_3,304,27.37,37,0.4507,0.5493
+draw_order_4,304,25.42,44,0.5066,0.4934
+draw_order_5,304,25.12,8,0.523,0.477
