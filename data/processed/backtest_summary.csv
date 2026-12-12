@@ -1,7 +1,7 @@
 test_name,draws_tested,hit_rate
-Hybrid 60 common / 40 missing,1805,0.2305
-Hybrid 70 common / 30 missing,1805,0.2305
-Most-common top zone signatures,1805,0.2294
-Hybrid 50 common / 50 missing,1805,0.2194
-Missing-pattern top zone signatures,1805,0.1828
-Random signature baseline estimate,1805,0.0911
+Hybrid 60 common / 40 missing,1806,0.2303
+Hybrid 70 common / 30 missing,1806,0.2303
+Most-common top zone signatures,1806,0.2292
+Hybrid 50 common / 50 missing,1806,0.2193
+Missing-pattern top zone signatures,1806,0.1827
+Random signature baseline estimate,1806,0.0911

@@ -303,3 +303,4 @@ draw_date,ball_machine,ball_set,draw_order_1,draw_order_2,draw_order_3,draw_orde
 2026-12-01,15,19,17,23,15,14,10,12,8,https://www.euro-millions.com/results/01-12-2026,ok,2026-12-02T17:48:08.117264+00:00
 2026-12-04,15,19,2,10,50,36,16,10,9,https://www.euro-millions.com/results/04-12-2026,ok,2026-12-09T07:04:48.723571+00:00
 2026-12-08,15,19,22,11,24,26,36,5,8,https://www.euro-millions.com/results/08-12-2026,ok,2026-12-09T07:04:49.387780+00:00
+2026-12-11,,,,,,,,,,https://www.lottery.co.uk/euromillions/results-11-12-2026,"error: ConnectTimeout: HTTPSConnectionPool(host='www.lottery.co.uk', port=443): Max retries exceeded with url: /euromillions/results-11-12-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lottery.co.uk', port=443) at 0x7ea59b617b30>, 'Connection to www.lottery.co.uk timed out. (connect timeout=25)'))",2026-12-12T12:00:14.346417+00:00
