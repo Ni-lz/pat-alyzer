@@ -1,92 +1,92 @@
 [
   {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":1,
-    "numbers":"19, 20, 33, 38, 50",
+    "numbers":"12, 23, 40, 41, 42",
     "stars":"7, 12",
     "main_matches_against_latest_known_draw":0,
     "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   },
   {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":2,
-    "numbers":"6, 11, 34, 35, 43",
+    "numbers":"18, 21, 33, 40, 44",
+    "stars":"7, 9",
+    "main_matches_against_latest_known_draw":0,
+    "star_matches_against_latest_known_draw":0,
+    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
+  },
+  {
+    "latest_draw_date":"2026-12-15",
+    "ticket_number":3,
+    "numbers":"2, 9, 35, 40, 49",
+    "stars":"7, 11",
+    "main_matches_against_latest_known_draw":0,
+    "star_matches_against_latest_known_draw":0,
+    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
+  },
+  {
+    "latest_draw_date":"2026-12-15",
+    "ticket_number":4,
+    "numbers":"1, 4, 38, 45, 50",
+    "stars":"4, 5",
+    "main_matches_against_latest_known_draw":1,
+    "star_matches_against_latest_known_draw":0,
+    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
+  },
+  {
+    "latest_draw_date":"2026-12-15",
+    "ticket_number":5,
+    "numbers":"3, 25, 40, 42, 44",
+    "stars":"8, 11",
+    "main_matches_against_latest_known_draw":1,
+    "star_matches_against_latest_known_draw":0,
+    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
+  },
+  {
+    "latest_draw_date":"2026-12-15",
+    "ticket_number":6,
+    "numbers":"3, 4, 33, 41, 48",
     "stars":"3, 11",
     "main_matches_against_latest_known_draw":0,
-    "star_matches_against_latest_known_draw":1,
-    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
-  },
-  {
-    "latest_draw_date":"2026-12-11",
-    "ticket_number":3,
-    "numbers":"16, 19, 32, 33, 40",
-    "stars":"3, 12",
-    "main_matches_against_latest_known_draw":1,
-    "star_matches_against_latest_known_draw":1,
-    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
-  },
-  {
-    "latest_draw_date":"2026-12-11",
-    "ticket_number":4,
-    "numbers":"6, 9, 33, 34, 37",
-    "stars":"7, 11",
-    "main_matches_against_latest_known_draw":1,
     "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   },
   {
-    "latest_draw_date":"2026-12-11",
-    "ticket_number":5,
-    "numbers":"1, 4, 37, 45, 48",
-    "stars":"1, 4",
-    "main_matches_against_latest_known_draw":1,
-    "star_matches_against_latest_known_draw":1,
-    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
-  },
-  {
-    "latest_draw_date":"2026-12-11",
-    "ticket_number":6,
-    "numbers":"6, 10, 33, 41, 49",
-    "stars":"2, 5",
-    "main_matches_against_latest_known_draw":0,
-    "star_matches_against_latest_known_draw":0,
-    "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
-  },
-  {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":7,
-    "numbers":"11, 20, 40, 43, 44",
-    "stars":"2, 10",
+    "numbers":"16, 18, 40, 41, 49",
+    "stars":"5, 11",
     "main_matches_against_latest_known_draw":0,
     "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   },
   {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":8,
-    "numbers":"6, 18, 34, 37, 49",
-    "stars":"2, 8",
-    "main_matches_against_latest_known_draw":1,
+    "numbers":"6, 25, 43, 44, 48",
+    "stars":"9, 11",
+    "main_matches_against_latest_known_draw":2,
     "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   },
   {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":9,
-    "numbers":"1, 6, 34, 37, 44",
-    "stars":"2, 7",
+    "numbers":"6, 18, 41, 43, 44",
+    "stars":"3, 7",
     "main_matches_against_latest_known_draw":1,
     "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   },
   {
-    "latest_draw_date":"2026-12-11",
+    "latest_draw_date":"2026-12-15",
     "ticket_number":10,
-    "numbers":"16, 21, 33, 40, 47",
-    "stars":"3, 8",
-    "main_matches_against_latest_known_draw":0,
-    "star_matches_against_latest_known_draw":1,
+    "numbers":"6, 14, 33, 37, 43",
+    "stars":"7, 8",
+    "main_matches_against_latest_known_draw":1,
+    "star_matches_against_latest_known_draw":0,
     "note":"This compares generated tickets against the latest known draw only for post-build tracking; it is not a future prediction score."
   }
 ]
